@@ -1,0 +1,14 @@
+<h2>➕ Add Student</h2>
+<form (ngSubmit)="addStudent()" #studentForm="ngForm">
+  <label>Name:</label>
+  <input name="name" type="text" [(ngModel)]="name" required /><br><br>
+
+  <label>Age:</label>
+  <input name="age" type="number" [(ngModel)]="age" required /><br><br>
+
+  <label>Course:</label>
+  <input name="course" type="text" [(ngModel)]="course" required /><br><br>
+
+  <button type="submit">Add Student</button>
+</form>
+

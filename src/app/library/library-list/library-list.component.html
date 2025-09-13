@@ -1,0 +1,20 @@
+<h2>📚 Library List</h2>
+
+<form (ngSubmit)="addLibrary()">
+  <input type="text" [(ngModel)]="newLibrary.name" name="name" placeholder="Library Name" required />
+  <input type="text" [(ngModel)]="newLibrary.location" name="location" placeholder="Location" required />
+  <button type="submit">➕ Add Library</button>
+</form>
+
+<table border="1" style="margin-top: 20px;">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Location</th>
+  </tr>
+  <tr *ngFor="let library of libraries">
+    <td>{{ library.id }}</td>
+    <td>{{ library.name }}</td>
+    <td>{{ library.location }}</td>
+  </tr>
+</table>
